@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Холодок | Мороженое сближающее поколения</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <div class="logo-placeholder">❄️ ХОЛОДОК</div>
+                </a>
+            </div>
+            <nav class="nav">
+                <button class="nav-toggle" aria-label="Меню">☰</button>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О заводе</a></li>
+                    <li><a href="products.html">Продукция</a></li>
+                    <li><a href="production.html">Производство</a></li>
+                    <li><a href="brandbook.html">Брендбук</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Молочный завод «Холодок»</h1>
+                <p>Мороженое, которое сближает поколения</p>
+                <a href="products.html" class="btn btn-primary">Смотреть каталог</a>
+            </div>
+        </section>
+
+        <section class="about-short">
+            <div class="container">
+                <h2>О нас</h2>
+                <p>Молочный завод «Холодок» — это семейное предприятие, основанное на любви к традициям и качеству. Мы создаём мороженое, которое возвращает вкус из детства и объединяет всю семью за одним столом. Натуральные ингредиенты, ручной контроль и душевное отношение — секреты нашего успеха.</p>
+            </div>
+        </section>
+
+        <section class="story">
+            <div class="container">
+                <h2>Почему нас выбирают</h2>
+                <div class="story-content">
+                    <div class="story-text">
+                        <p>Даша и Тема родились и выросли в Ишимбае, они всегда были вместе. Всё начиналось с дружбы, а после, когда они стали старше, переросло в настоящую любовь. У них была традиция — раз в неделю есть мороженое.</p>
+                        <p>Потом они поступили в вуз и переехали в Уфу, поженились. Но в большом городе им очень не хватало их любимого ритуала — коротать часы за вкусной порцией мороженого. Сколько бы они ни искали, подходящего не было.</p>
+                        <p>Тогда Артём решил поднять настроение Даше и вывел сам рецептуру мороженого. Так родился первый продукт молочного завода «Холодок».</p>
+                    </div>
+                    <div class="story-image">
+                        <img src="images/темадаша.png" alt="История Холодок" onerror="this.src='https://via.placeholder.com/500x400/a8e6cf/2c3e50?text=История+любви'">
+                        <p class="image-hint"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="advantages">
+            <div class="container">
+                <h2>Наши преимущества</h2>
+                <div class="advantages-grid">
+                    <div class="advantage-card">
+                        <div class="advantage-icon">🍦</div>
+                        <h3>Традиционные рецептуры</h3>
+                        <p>Готовим по ГОСТу, который помнят бабушки и любят внуки</p>
+                    </div>
+                    <div class="advantage-card">
+                        <div class="advantage-icon">❤️</div>
+                        <h3>Сделано с любовью</h3>
+                        <p>Каждая порция — частичка нашей души и заботы</p>
+                    </div>
+                    <div class="advantage-card">
+                        <div class="advantage-icon">👨‍👩‍👧‍👦</div>
+                        <h3>Сближает поколения</h3>
+                        <p>Мороженое для всей семьи — от мала до велика</p>
+                    </div>
+                    <div class="advantage-card">
+                        <div class="advantage-icon">🌿</div>
+                        <h3>Натуральные ингредиенты</h3>
+                        <p>Только цельное молоко и сливки высшего качества</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="hits">
+            <div class="container">
+                <h2>Хиты продаж</h2>
+                <div class="products-grid hits-grid">
+                    <div class="product-card">
+                        <img src="images/пломбир.jpg" alt="Пломбир классический" onerror="this.src='https://via.placeholder.com/400x400/a8e6cf/ffffff?text=Пломбир'">
+                        <h3>Пломбир классический</h3>
+                        <p>Нежный сливочный вкус из детства. 15% жирности</p>
+                        <div class="price">99 ₽</div>
+                        <button class="btn btn-outline product-detail-btn" data-id="1">Подробнее</button>
+                        <p class="image-hint-small"></p>
+                    </div>
+                    <div class="product-card">
+                        <img src="images/крем.jpg" alt="Крем-брюле" onerror="this.src='https://via.placeholder.com/400x400/b19cd9/ffffff?text=Крем-брюле'">
+                        <h3>Крем-брюле</h3>
+                        <p>С карамельным сиропом и топлёным молоком</p>
+                        <div class="price">109 ₽</div>
+                        <button class="btn btn-outline product-detail-btn" data-id="2">Подробнее</button>
+                        <p class="image-hint-small"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-placeholder">❄️ ХОЛОДОК</div>
+                    <p>Мороженое сближающее поколения</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Быстрые ссылки</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="about.html">О заводе</a></li>
+                        <li><a href="products.html">Продукция</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contacts">
+                    <h4>Контакты</h4>
+                    <p>г. Уфа, ул. Трамвайная, д. 19</p>
+                    <p>+7 (347) 240-07-66</p>
+                    <p>reception_bhk@bashcold.ru</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Молочный завод «Холодок»</p>
+                <button class="scroll-top" aria-label="Наверх">↑ Наверх</button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

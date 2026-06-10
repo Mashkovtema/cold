@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Продукция | Холодок</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo"><a href="index.html"><div class="logo-placeholder">❄️ ХОЛОДОК</div></a></div>
+            <nav class="nav">
+                <button class="nav-toggle">☰</button>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О заводе</a></li>
+                    <li><a href="products.html">Продукция</a></li>
+                    <li><a href="production.html">Производство</a></li>
+                    <li><a href="brandbook.html">Брендбук</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Наша продукция</h1>
+                <p>Выберите своё любимое мороженое</p>
+            </div>
+        </section>
+
+        <section class="filters">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Все</button>
+                    <button class="filter-btn" data-filter="classic">Классическое</button>
+                    <button class="filter-btn" data-filter="fruit">Фруктовое</button>
+                    <button class="filter-btn" data-filter="premium">Премиум</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="products-catalog">
+            <div class="container">
+                <div class="products-grid" id="products-grid">
+                    <div class="product-card" data-category="classic">
+                        <img src="images/пломбир.jpg" alt="Пломбир классический" onerror="this.src='https://via.placeholder.com/400x400/a8e6cf/ffffff?text=Пломбир'">
+                        <h3>Пломбир классический</h3>
+                        <p>Нежный сливочный вкус из детства. 15% жирности. Без растительных жиров.</p>
+                        <div class="price">99 ₽</div>
+                        <button class="btn btn-outline product-detail-btn" data-id="1">Подробнее</button>
+                        <p class="image-hint-small"></p>
+                    </div>
+
+                    <div class="product-card" data-category="classic">
+                        <img src="images/крем.jpg" alt="Крем-брюле" onerror="this.src='https://via.placeholder.com/400x400/b19cd9/ffffff?text=Крем-брюле'">
+                        <h3>Крем-брюле</h3>
+                        <p>С карамельным сиропом и топлёным молоком. Традиционная рецептура.</p>
+                        <div class="price">109 ₽</div>
+                        <button class="btn btn-outline product-detail-btn" data-id="2">Подробнее</button>
+                        <p class="image-hint-small"></p>
+                    </div>
+
+                    <div class="product-card" data-category="classic">
+                        <img src="images/ваниль.jpg" alt="Ванильное мороженое" onerror="this.src='https://via.placeholder.com/400x400/a8e6cf/ffffff?text=Ванильное'">
+                        <h3>Ванильное мороженое</h3>
+                        <p>Натуральная ваниль из Мадагаскара. Классика, проверенная временем.</p>
+                        <div class="price">89 ₽</div>
+                        <button class="btn btn-outline product-detail-btn" data-id="3">Подробнее</button>
+                        <p class="image-hint-small"></p>
+                    </div>
+
+                    <div class="product-card" data-category="fruit">
+                        <img src="images/манго.jpg" alt="Фруктовый лёд" onerror="this.src='https://via.placeholder.com/400x400/a8e6cf/ffffff?text=Фруктовый+лёд'">
+                        <h3>Фруктовый лёд "Манго-маракуйя"</h3>
+                        <p>Натуральный сок, кусочки фруктов. Освежает в летний зной.</p>
+                        <div class="price">79 ₽</div>
+                        <button class="btn btn-outline product-detail-btn" data-id="4">Подробнее</button>
+                        <p class="image-hint-small"></p>
+                    </div>
+
+                    <div class="product-card" data-category="premium">
+                        <img src="images/фисташка.jpg" alt="Фисташковый пломбир" onerror="this.src='https://via.placeholder.com/400x400/b19cd9/ffffff?text=Фисташковый'">
+                        <h3>Фисташковый пломбир</h3>
+                        <p>Итальянские фисташки, ручная работа. Премиум-серия.</p>
+                        <div class="price">189 ₽</div>
+                        <button class="btn btn-outline product-detail-btn" data-id="5">Подробнее</button>
+                        <p class="image-hint-small"></p>
+                    </div>
+
+                    <div class="product-card" data-category="classic">
+                        <img src="images/эскимо.jpg" alt="Эскимо в шоколаде" onerror="this.src='https://via.placeholder.com/400x400/a8e6cf/ffffff?text=Эскимо'">
+                        <h3>Эскимо в шоколаде</h3>
+                        <p>Пломбир в натуральной шоколадной глазури. Хрустящая посыпка.</p>
+                        <div class="price">119 ₽</div>
+                        <button class="btn btn-outline product-detail-btn" data-id="6">Подробнее</button>
+                        <p class="image-hint-small"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-body">
+                <h2>Детальная информация о товаре</h2>
+                <p>Здесь будет подробное описание мороженого, состав, пищевая ценность и отзывы.</p>
+                <p>Это заглушка. В реальном проекте данные загружаются из CMS или базы данных.</p>
+                <img src="https://via.placeholder.com/400x400/a8e6cf/2c3e50?text=Детали+товара" alt="Детали">
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo"><div class="logo-placeholder">❄️ ХОЛОДОК</div><p>Мороженое сближающее поколения</p></div>
+                <div class="footer-links"><h4>Быстрые ссылки</h4><ul><li><a href="index.html">Главная</a></li><li><a href="about.html">О заводе</a></li><li><a href="products.html">Продукция</a></li><li><a href="contacts.html">Контакты</a></li></ul></div>
+                <div class="footer-contacts"><h4>Контакты</h4><p>г. Уфа, ул. Трамвайная, д. 19</p><p>+7 (347) 240-07-66</p><p>reception_bhk@bashcold.ru</p></div>
+            </div>
+            <div class="footer-bottom"><p>© 2024 Молочный завод «Холодок»</p><button class="scroll-top">↑ Наверх</button></div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
